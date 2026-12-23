@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I’m Goodness Otikpo 👋
 
-<!--
-**Maxwellzino1/Maxwellzino1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science graduate | IT Support • Virtual Assistance • Graphic Design**
 
-Here are some ideas to get you started:
+I help people and businesses get work done with technology: solving computer problems, preparing clean documents, organising data and designing graphics. I’m also growing my skills in AI training and HTML.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured project
+**Zik Preps**: a JAMB preparation web app with practice questions, timed tests and offline access. [View the code](https://github.com/Maxwellzino1/zikprep.github.io)
+
+### 🛠️ Skills
+- **Code and AI:** HTML, AI training
+- **IT support:** hardware and software setup, troubleshooting
+- **Productivity:** Microsoft Word, Excel, PowerPoint, research and data analysis
+- **Design:** Canva, Adobe Photoshop, video and photo editing
+
+### 📫 Contact
+📧 otikpogoodness@gmail.com
+
+*Open to IT support, virtual assistant and design opportunities.*
