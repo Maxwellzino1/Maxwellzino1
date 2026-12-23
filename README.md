@@ -5,7 +5,7 @@
 I help people and businesses get work done with technology: solving computer problems, preparing clean documents, organising data and designing graphics. I’m also growing my skills in AI training and HTML.
 
 ### 🚀 Featured project
-**Zik Preps**: a JAMB preparation web app with practice questions, timed tests and offline access. [View the code](https://github.com/Maxwellzino1/zikprep.github.io)
+**Zik Preps**: a JAMB preparation web app with practice questions, timed tests and offline access. (https://github.com/Maxwellzino1/zikprep.github.io)
 
 ### 🛠️ Skills
 - **Code and AI:** HTML, AI training
